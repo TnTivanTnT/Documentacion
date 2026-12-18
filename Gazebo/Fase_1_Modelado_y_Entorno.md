@@ -10,9 +10,6 @@ Crea el archivo **`description/robot.urdf`** y pega este código completo. Es un
 ```xml
 <?xml version="1.0"?>
 <robot name="mi_robot">
-
-  <!-- LINK DE REFERENCIA PARA EL MAPA-->
-  <link name="base_footprint"></link>
   
   <!-- LINK DE ORIGEN (En el suelo, entre las ruedas) -->
   <link name="base_link"></link>
